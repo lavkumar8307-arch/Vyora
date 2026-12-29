@@ -40,21 +40,21 @@
           <label class="field-label" for="address">Street address</label>
           <input id="address" name="address" autocomplete="street-address" placeholder="123 Main Street" required>
           <div class="field-grid field-grid-location">
-            <div><label class="field-label" for="city">City</label><input id="city" name="city" autocomplete="address-level2" placeholder="Brooklyn" required></div>
-            <div><label class="field-label" for="zip">ZIP code</label><input id="zip" name="zip" autocomplete="postal-code" placeholder="11201" required></div>
+            <div><label class="field-label" for="city">City</label><input id="city" name="city" autocomplete="address-level2" placeholder="Mumbai" required></div>
+            <div><label class="field-label" for="zip">PIN code</label><input id="zip" name="zip" autocomplete="postal-code" placeholder="400001" required></div>
           </div>
           <label class="field-label" for="country">Country</label>
           <select id="country" name="country" autocomplete="country-name" required>
             <option value="">Choose a country</option>
-            <option>United States</option><option>Canada</option><option>United Kingdom</option><option>Australia</option>
+            <option selected>India</option><option>United States</option><option>Canada</option><option>United Kingdom</option><option>Australia</option>
           </select>
         </section>
         <section class="form-section payment-section">
           <div class="form-section-title"><span>03</span><h2>Payment method</h2></div>
           <fieldset class="payment-options">
             <legend class="visually-hidden">Choose a payment method</legend>
-            <label class="payment-option"><input type="radio" name="payment" value="card" checked><span class="radio-mark"></span><span class="payment-option-copy"><strong>Credit or debit card</strong><small>Visa · Mastercard · Amex</small></span><span class="payment-icon">CARD</span></label>
-            <label class="payment-option"><input type="radio" name="payment" value="paypal"><span class="radio-mark"></span><span class="payment-option-copy"><strong>PayPal</strong><small>Pay securely with PayPal</small></span><span class="paypal-wordmark">PayPal</span></label>
+            <label class="payment-option"><input type="radio" name="payment" value="card" checked><span class="radio-mark"></span><span class="payment-option-copy"><strong>Credit or debit card</strong><small>Visa · Mastercard · RuPay</small></span><span class="payment-icon">CARD</span></label>
+            <label class="payment-option"><input type="radio" name="payment" value="paypal"><span class="radio-mark"></span><span class="payment-option-copy"><strong>UPI</strong><small>Pay securely with UPI</small></span><span class="paypal-wordmark">UPI</span></label>
             <label class="payment-option"><input type="radio" name="payment" value="delivery"><span class="radio-mark"></span><span class="payment-option-copy"><strong>Pay on delivery</strong><small>Pay when your shirts arrive</small></span><span class="payment-icon">COD</span></label>
           </fieldset>
           <div class="card-fields" id="card-fields">
@@ -74,9 +74,9 @@
         <div class="checkout-summary-head"><h2>Your bag</h2><a href="index.html#cart">Edit</a></div>
         <div class="checkout-items" id="checkout-items"></div>
         <div class="checkout-totals">
-          <div class="summary-line"><span>Subtotal</span><strong id="checkout-subtotal">$0.00</strong></div>
-          <div class="summary-line"><span>Shipping</span><strong id="checkout-shipping">$0.00</strong></div>
-          <div class="summary-line summary-total"><span>Total</span><strong id="checkout-total">$0.00</strong></div>
+          <div class="summary-line"><span>Subtotal</span><strong id="checkout-subtotal">₹0</strong></div>
+          <div class="summary-line"><span>Shipping</span><strong id="checkout-shipping">₹0</strong></div>
+          <div class="summary-line summary-total"><span>Total</span><strong id="checkout-total">₹0</strong></div>
         </div>
       </aside>
     </div>

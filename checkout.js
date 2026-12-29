@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }).join("") : `<div class="empty-cart"><h3>Your bag is empty.</h3><p>Add a favorite shirt before checkout.</p><a class="button button-dark" href="index.html#shop">Shop shirts <span aria-hidden="true">→</span></a></div>`;
 
     const subtotal = window.ThreadShop.cartSubtotal(cart);
-    const shipping = subtotal === 0 || subtotal >= 100 ? 0 : 8;
+    const shipping = subtotal === 0 || subtotal >= 1000 ? 0 : 99;
     document.getElementById("checkout-subtotal").textContent = window.ThreadShop.formatPrice(subtotal);
     document.getElementById("checkout-shipping").textContent = shipping === 0 ? "Free" : window.ThreadShop.formatPrice(shipping);
     document.getElementById("checkout-total").textContent = window.ThreadShop.formatPrice(subtotal + shipping);
